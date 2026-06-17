@@ -3,62 +3,96 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Restaurant-Website</title>
+    <title>Premium Restaurant | Exceptional Dining Experience</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav>
-        <h2>RESTAURANT</h2>
-        <ul>
-            <li><a href="#Home">Home</a></li>
-            <li><a href="#menu">Menu</a></li>
-            <li><a href="#About">About Us</a></li>
-            <li><a href="#Contact">Contact</a></li>
-        </ul>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">CULINARY DELIGHT</div>
+            <ul class="nav-menu">
+                <li><a href="#Home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#About">About</a></li>
+                <li><a href="#Contact">Contact</a></li>
+            </ul>
+        </div>
     </nav>
-    <header id="Home">
-        <h1>Deliciouos Food & Great Atmosphere</h1>
-        <a href="#menu">
-            <button>View Menu</button>
-        </a>
+    <header id="Home" class="hero">
+        <div class="hero-content">
+            <h1>Experience Culinary Excellence</h1>
+            <p class="tagline">Where premium ingredients meet exceptional craftsmanship</p>
+            <a href="#menu" class="cta-button">Explore Our Menu</a>
+        </div>
     </header>
     <main>
-        <section id="menu">
-            <h2>Our Menu</h2>
-            <p>Discover our delicious dishes and beverages.</p>
-            <div>
-                <img src="https://wp-cdn.typhur.com/wp-content/uploads/2025/01/homemade-pizza-in-air-fryer.jpg" alt="Dish 1">
-                <h3>Margherita Pizza</h3>
-                <p>A classic Italian pizza with fresh tomatoes, mozzarella cheese, and basil.</p>
-                <p>Price: $12.99</p>
-            </div>
-            <div>
-                <img src="https://www.recipetineats.com/tachyon/2019/05/Bibimbap_3.jpg?resize=900%2C1260&zoom=0.72"alt="Dish 2">
-                <h3>Bibimbap</h3>
-                <p>A traditional Korean mixed rice dish with vegetables and meat.</p>
-                <p>Price: $16.99</p>
-            </div>
-            <div>
-                <img src="https://media.istockphoto.com/id/184649544/photo/kim-bap.jpg?s=612x612&w=0&k=20&c=boj-2-IaUeB3P3fLJ-lpV1yNeaUVHNEkmmZ7BeDeKvA=" alt="Dish 3">
-                <h3>Kimbap</h3>
-                <p>A cooked rice, vegetables, meat, or fish rolled in dried sheets of seaweed (gim) and sliced into bite-sized pieces</p>
-                <p>Price: $20.99</p>
+        <section id="menu" class="menu-section">
+            <div class="container">
+                <h2>Our Signature Dishes</h2>
+                <p class="section-intro">Each dish is carefully crafted using the finest ingredients sourced from trusted suppliers. Our culinary team brings years of experience to create memorable dining experiences.</p>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-image">
+                            <img src="https://wp-cdn.typhur.com/wp-content/uploads/2025/01/homemade-pizza-in-air-fryer.jpg" alt="Margherita Pizza">
+                        </div>
+                        <div class="menu-content">
+                            <h3>Margherita Pizza</h3>
+                            <p>A classic Italian pizza with fresh tomatoes, mozzarella cheese, and basil.</p>
+                            <p class="price">$12.99</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">
+                            <img src="https://www.recipetineats.com/tachyon/2019/05/Bibimbap_3.jpg?resize=900%2C1260&zoom=0.72" alt="Bibimbap">
+                        </div>
+                        <div class="menu-content">
+                            <h3>Bibimbap</h3>
+                            <p>A traditional Korean mixed rice dish with vegetables and meat.</p>
+                            <p class="price">$16.99</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">
+                            <img src="https://media.istockphoto.com/id/184649544/photo/kim-bap.jpg?s=612x612&w=0&k=20&c=boj-2-IaUeB3P3fLJ-lpV1yNeaUVHNEkmmZ7BeDeKvA=" alt="Kimbap">
+                        </div>
+                        <div class="menu-content">
+                            <h3>Kimbap</h3>
+                            <p>Rice, vegetables, and meat rolled in seaweed sheets and sliced into bite-sized pieces</p>
+                            <p class="price">$20.99</p>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
-            <section id="About">
-                <h2>About Us</h2>
-                <p>We are passionate about serving delicious food in a welcoming atmosphere. Our chefs use fresh ingredients to create mouthwatering dishes that will satisfy your cravings.</p>
-            </section>
-                <section id="Contact">
-                    <h2>Contact Us</h2>
-                    <p>Have questions or want to make a reservation? Contact us at:</p>
-                    <ul>
-                        <li>Email: <a href="mailto:info@deliciousfood.com">info@deliciousfood.com</a></li>
-                        <li>Phone: <a href="tel:+917003452378">+917003452378</a></li>
-                    </ul>
-                </section>
-                <footer>
-                    <p>&copy; 2023 Delicious Food. All rights reserved.</p>
-                </footer>
+        <section id="About" class="about-section">
+            <div class="container">
+                <h2>About Our Restaurant</h2>
+                <p>Founded with a passion for culinary excellence, our restaurant has become a beloved destination for food enthusiasts. We believe that great food is more than just sustenance—it's an experience that brings people together and creates lasting memories.</p>
+                <p>Our team of highly trained chefs brings international expertise and creative vision to every dish. We are committed to using only the finest, freshest ingredients sourced from local and premium suppliers. Each plate that leaves our kitchen is a testament to our dedication to quality and craftsmanship.</p>
+                <p>Beyond exceptional food, we pride ourselves on our warm hospitality and attentive service. Our carefully designed dining space provides the perfect ambiance for intimate dinners, family celebrations, and special occasions.</p>
+            </div>
+        </section>
+        <section id="Contact" class="contact-section">
+            <div class="container">
+                <h2>Get In Touch</h2>
+                <p>We'd love to hear from you! Whether you have questions, would like to make a reservation, or want to discuss special events, our team is ready to help.</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <a href="mailto:info@deliciousfood.com">info@deliciousfood.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Phone</h3>
+                        <a href="tel:+917003452378">+91 7003 452 378</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer>
+            <div class="container">
+                <p>&copy; 2024 Culinary Delight. All rights reserved.</p>
+                <p>Crafted with passion | Served with excellence</p>
+            </div>
+        </footer>
     </main>
-</body>
+</body>>
